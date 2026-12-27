@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Ещё пять минут</title>
+<meta name="claude:search" content="Хоррор-игра от первого лица в браузере: заброшенный торговый центр «Эдем», найденные кассеты и телевизоры, кровавые скримеры. Глава 1 «Бюро находок» — два монстра, около 30 минут. Глава 2 «Лишние этажи» — семь скрытых этажей, у каждого свой монстр, 60–90 минут. Управление: клавиатура и мышь или касания на телефоне, лучше в наушниках.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#070707">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three/three.module.js","three/addons/":"./vendor/three/addons/"}}</script>
+</head>
+<body>
+<canvas id="view" aria-label="Игра"></canvas>
+<div id="hud" hidden>
+  <div id="dot"></div><div id="prompt"></div><div id="obj"><small>ЗАДАЧА</small><span></span><em></em></div><div id="inv"></div>
+  <div id="stam"><i></i></div><div id="scan"></div><div id="cp">сохранено</div><div id="hint"></div><div id="sub"></div>
+</div>
+<div id="card"></div>
+<div id="note" hidden><div class="paper"></div><p>E — закрыть</p></div>
+<div id="menu"></div>
+<div id="turn"><svg viewBox="0 0 24 24"><rect x="7.5" y="3" width="9" height="16" rx="1.8"/><path d="M4 15.5c.4 3 2.6 5 5.5 5.5M20 8.500c-.4-3-2.600-5-5.500-5.500"/></svg>Поверни телефон:<br>игра идёт боком</div>
+<div id="load"><b>ЕЩЁ ПЯТЬ МИНУТ</b><div><i></i></div><span>загрузка</span></div>
+<script>if (!(window.HTMLScriptElement && HTMLScriptElement.supports && HTMLScriptElement.supports('importmap'))) document.querySelector('#load span').textContent = /[?&]app/.test(location.search) ? 'Телефону нужен свежий «Android System WebView». Обнови его в Google Play и открой игру снова.' : 'Браузер слишком старый для этой игры. Нужен Chrome или Edge 89+, Firefox 108+, Safari 16.4+.';</script>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

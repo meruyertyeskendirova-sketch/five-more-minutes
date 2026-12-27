@@ -1,0 +1,19 @@
+# снимки и промежуточные файлы проверок; описания звуков нужны для tools/mkmeta.py
+tools/out/*
+!tools/out/m_*.json
+!tools/out/.keep
+# исходные записи голосов: в игре лежат уже готовые
+tools/voice_raw/
+tools/voice_raw2/
+# ключ подписи APK: никому не показывать и не терять
+android/key/
+# готовые сборки кладутся в раздел Releases, для git они слишком большие
+dist/
+# рабочие файлы Blender: собираются скриптами из blender/scripts
+blender/blend/
+# заметки с полным сюжетом и планами
+docs/
+__pycache__/
+*.pyc
+.DS_Store
+.claude/
